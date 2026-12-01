@@ -10,7 +10,7 @@
 // layout engine to fight, and no layout engine to do the work either — moving
 // a box means changing its coordinates here.
 
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -22,7 +22,7 @@ const THEMES = {
   light: {
     bg: "transparent",
     text: "#1f2328",
-    muted: "#57606a",
+    muted: "#4a5560",
     edge: "#57606a",
     accents: {
       src: "#8250df",
@@ -44,7 +44,7 @@ const THEMES = {
   dark: {
     bg: "transparent",
     text: "#e6edf3",
-    muted: "#9198a1",
+    muted: "#adb6c0",
     edge: "#8b949e",
     accents: {
       src: "#d2a8ff",
@@ -65,13 +65,34 @@ const THEMES = {
   },
 };
 
-const FONT =
-  '-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif';
+// The handwriting font is embedded as base64 rather than linked.
+//
+// GitHub serves README images through <img>, and an <img>-embedded SVG cannot
+// load external resources — a linked webfont would silently fall back to the
+// system sans. Self-contained is the only way the lettering survives, which is
+// also how Excalidraw's own SVG export does it.
+//
+// Architects Daughter (SIL OFL, Kimberly Geswein), subset to the ~100 glyphs
+// these diagrams actually use: 9KB rather than 13KB for the full face.
+const FONT_FILE = new URL("./fonts/ArchitectsDaughter-subset.woff2", import.meta.url);
+const FONT_B64 = readFileSync(FONT_FILE).toString("base64");
+// No quoted family names: the attribute is emitted inside single quotes.
+const FONT = "MDPHand, Segoe Print, Bradley Hand, cursive";
+
+const FONT_FACE = `  <defs>
+    <style>
+      @font-face {
+        font-family: "MDPHand";
+        src: url("data:font/woff2;base64,${FONT_B64}") format("woff2");
+        font-weight: 400 700;
+      }
+    </style>
+  </defs>`;
 
 function textBlock(node, theme) {
   const cx = node.x + node.w / 2;
   const lines = node.label;
-  const lineH = 18;
+  const lineH = 20;
   // Vertically centre the stack; the title line is a little taller.
   const total = lines.length * lineH;
   const top = node.y + node.h / 2 - total / 2 + 13;
@@ -79,7 +100,7 @@ function textBlock(node, theme) {
     .map((l, i) => {
       const bold = i === 0;
       const fill = bold ? theme.text : theme.muted;
-      const size = bold ? 14.5 : 12.5;
+      const size = bold ? 17 : 14.5;
       const weight = bold ? 600 : 400;
       return `  <text x="${cx}" y="${top + i * lineH}" text-anchor="middle" font-family='${FONT}' font-size="${size}" font-weight="${weight}" fill="${fill}">${esc(l)}</text>`;
     })
@@ -91,8 +112,8 @@ function drawNode(node, theme, rand) {
   const fill = theme.fills[node.kind] ?? theme.fills.obs;
   const paths =
     node.shape === "cylinder"
-      ? cylinder(node.x, node.y, node.w, node.h, rand)
-      : rect(node.x, node.y, node.w, node.h, rand, { radius: node.shape === "bus" ? 3 : 12 });
+      ? cylinder(node.x, node.y, node.w, node.h, rand, { wobble: 2.6 })
+      : rect(node.x, node.y, node.w, node.h, rand, { radius: node.shape === "bus" ? 3 : 12, wobble: 2.6 });
 
   // A soft fill behind the sketched outline: the hand-drawn strokes do not
   // close cleanly, so filling the paths themselves leaks colour.
@@ -104,8 +125,8 @@ function drawNode(node, theme, rand) {
 
   const stroke = paths
     .map(
-      (d) =>
-        `  <path d="${d}" fill="none" stroke="${accent}" stroke-width="1.6" stroke-linecap="round"/>`,
+      (d, i) =>
+          `  <path d="${d}" fill="none" stroke="${accent}" stroke-width="${i % 2 ? 1.5 : 2.1}" stroke-linecap="round" stroke-linejoin="round"/>`,
     )
     .join("\n");
 
@@ -120,26 +141,26 @@ function drawEdge(edge, nodes, theme, rand) {
   const dashed = edge.dashed ? ' stroke-dasharray="5 5"' : "";
   const colour = edge.dashed ? theme.muted : theme.edge;
 
-  const segs = line(x1, y1, x2, y2, rand, { wobble: 2.2, passes: edge.dashed ? 1 : 2 });
-  const head = arrowHead(x1, y1, x2, y2, rand);
+  const segs = line(x1, y1, x2, y2, rand, { wobble: 3.2, passes: edge.dashed ? 1 : 2 });
+  const head = arrowHead(x1, y1, x2, y2, rand, 11);
 
   const label = edge.label
-    ? `  <rect x="${(x1 + x2) / 2 - edge.label.length * 3.5 - 4}" y="${(y1 + y2) / 2 - 18}" width="${edge.label.length * 7 + 8}" height="15" rx="3" fill="${theme.fills.obs}"/>\n` +
-      `  <text x="${(x1 + x2) / 2}" y="${(y1 + y2) / 2 - 6}" text-anchor="middle" font-family='${FONT}' font-size="11.5" fill="${theme.muted}">${esc(edge.label)}</text>`
+    ? `  <rect x="${(x1 + x2) / 2 - edge.label.length * 3.8 - 5}" y="${(y1 + y2) / 2 - 18}" width="${edge.label.length * 7.6 + 10}" height="15" rx="3" fill="${theme.fills.obs}"/>\n` +
+      `  <text x="${(x1 + x2) / 2}" y="${(y1 + y2) / 2 - 6}" text-anchor="middle" font-family='${FONT}' font-size="13" fill="${theme.muted}">${esc(edge.label)}</text>`
     : "";
 
   return (
     segs
       .map(
         (d) =>
-          `  <path d="${d}" fill="none" stroke="${colour}" stroke-width="1.4" stroke-linecap="round"${dashed}/>`,
+          `  <path d="${d}" fill="none" stroke="${colour}" stroke-width="1.8" stroke-linecap="round"${dashed}/>`,
       )
       .join("\n") +
     "\n" +
     head
       .map(
         (d) =>
-          `  <path d="${d}" fill="none" stroke="${colour}" stroke-width="1.4" stroke-linecap="round"/>`,
+          `  <path d="${d}" fill="none" stroke="${colour}" stroke-width="1.8" stroke-linecap="round"/>`,
       )
       .join("\n") +
     (label ? "\n" + label : "")
@@ -171,6 +192,7 @@ function render(scene, themeName) {
   ].join("\n");
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${scene.w} ${scene.h}" width="${scene.w}" height="${scene.h}" role="img" aria-label="${esc(scene.alt)}">
   <title>${esc(scene.alt)}</title>
+${FONT_FACE}
 ${body}
 </svg>
 `;
@@ -244,7 +266,7 @@ const serving = {
     { from: "api", to: "ui", fromSide: "bottom", toSide: "top" },
     { from: "api", to: "obs", fromSide: "bottom", toSide: "right", dashed: true, label: "metrics" },
     { from: "af", to: "batch", fromSide: "top", toSide: "left", dashed: true, label: "schedules" },
-    { from: "af", to: "ice", dashed: true, label: "snapshot expiry" },
+    { from: "af", to: "ice", dashed: true, label: "expiry" },
   ],
 };
 

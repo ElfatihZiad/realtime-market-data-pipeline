@@ -1,180 +1,189 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" role="img" aria-label="Serving and orchestration: batch loaders and ClickHouse into dbt marts, into FastAPI and the dashboard, with Airflow scheduling batch work and Prometheus, Grafana and Jaeger observing.">
   <title>Serving and orchestration: batch loaders and ClickHouse into dbt marts, into FastAPI and the dashboard, with Airflow scheduling batch work and Prometheus, Grafana and Jaeger observing.</title>
-  <path d="M 155.28 44.43 C 167.29 56.43, 178.2 68.56, 191.8 78.37" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 155.34 44.67 C 166.17 57.8, 179.6 66.08, 191.63 78.14" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 192 78 L 188.31 69.79" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 192 78 L 183.42 75.27" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 155.09 111.11 C 168.23 101.51, 180.98 90.45, 191.34 77.46" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 154.16 111.53 C 166.11 99.16, 180.79 90.44, 192.21 77.73" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 192 78 L 183.42 80.73" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 192 78 L 188.31 86.21" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 349.77 77.83 C 361.19 78.51, 372.07 79.41, 383.34 79.72" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 350.52 78.11 C 360.89 77.7, 372.59 80.92, 384.25 79.34" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 384 80 L 376.01 75.85" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 384 80 L 375.58 83.18" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 511.77 79.66 C 524.18 80.47, 535.66 80.37, 547.35 78.18" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 511.6 79.75 C 523.45 78.59, 535.74 79.67, 547.87 77.51" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 548 78 L 539.59 74.79" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 548 78 L 540 82.12" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 711.14 78.47 C 722.11 77.04, 732.63 77.4, 744.06 79.28" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 710.95 78.26 C 722.31 79.72, 733.18 78.26, 744.7 79.55" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 744 80 L 736.02 75.84" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 744 80 L 735.58 83.17" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 818.27 120.35 C 816.47 137.79, 818.89 154.04, 817.65 171.54" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 817.48 120.25 C 816.7 136.7, 820.01 154.69, 818.74 171.18" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 818 172 L 821.67 163.78" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 818 172 L 814.33 163.78" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 818.54 119.57 C 791.08 185.55, 762.67 251.5, 734.23 319.55" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 5"/>
-  <path d="M 734 320 L 740.57 313.84" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 734 320 L 733.8 311" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <rect x="747.5" y="202" width="57" height="15" rx="3" fill="#f6f8fa"/>
-  <text x="776" y="214" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif' font-size="11.5" fill="#57606a">metrics</text>
-  <path d="M 91.41 263.59 C 124.49 203.32, 156.58 140.82, 192.09 77.91" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 5"/>
-  <path d="M 192 78 L 184.85 83.47" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 192 78 L 191.3 86.97" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <rect x="106" y="153" width="71" height="15" rx="3" fill="#f6f8fa"/>
-  <text x="141.5" y="165" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif' font-size="11.5" fill="#57606a">schedules</text>
-  <path d="M 170.48 301.66 C 188.4 302.86, 207.11 304.08, 226.18 306.58" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 5"/>
-  <path d="M 226 307 L 218.22 302.48" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 226 307 L 217.44 309.77" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round"/>
-  <rect x="141.5" y="286" width="113" height="15" rx="3" fill="#f6f8fa"/>
-  <text x="198" y="298" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif' font-size="11.5" fill="#57606a">snapshot expiry</text>
+  <defs>
+    <style>
+      @font-face {
+        font-family: "MDPHand";
+        src: url("data:font/woff2;base64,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") format("woff2");
+        font-weight: 400 700;
+      }
+    </style>
+  </defs>
+  <path d="M 155.35 44.28 C 167.31 56.57, 177.9 69.01, 191.74 78.46" fill="none" stroke="#57606a" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 155.42 44.59 C 165.9 58.29, 179.65 65.9, 191.54 78.17" fill="none" stroke="#57606a" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 192 78 L 187.49 67.97" fill="none" stroke="#57606a" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 192 78 L 181.52 74.66" fill="none" stroke="#57606a" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 155.11 111.14 C 168.49 101.86, 181.37 90.75, 191.17 77.33" fill="none" stroke="#57606a" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 153.95 111.67 C 165.84 98.92, 181.13 90.75, 192.27 77.67" fill="none" stroke="#57606a" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 192 78 L 181.52 81.34" fill="none" stroke="#57606a" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 192 78 L 187.49 88.03" fill="none" stroke="#57606a" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 349.77 77.83 C 361.19 78.51, 372.07 79.41, 383.34 79.72" fill="none" stroke="#57606a" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 350.52 78.11 C 360.89 77.7, 372.59 80.92, 384.25 79.34" fill="none" stroke="#57606a" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 384 80 L 374.24 74.93" fill="none" stroke="#57606a" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 384 80 L 373.71 83.89" fill="none" stroke="#57606a" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 511.77 79.66 C 524.18 80.47, 535.66 80.37, 547.35 78.18" fill="none" stroke="#57606a" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 511.6 79.75 C 523.45 78.59, 535.74 79.67, 547.87 77.51" fill="none" stroke="#57606a" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 548 78 L 537.72 74.08" fill="none" stroke="#57606a" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 548 78 L 538.22 83.04" fill="none" stroke="#57606a" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 711.14 78.47 C 722.11 77.04, 732.63 77.4, 744.06 79.28" fill="none" stroke="#57606a" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 710.95 78.26 C 722.31 79.72, 733.18 78.26, 744.7 79.55" fill="none" stroke="#57606a" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 744 80 L 734.25 74.92" fill="none" stroke="#57606a" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 744 80 L 733.7 83.87" fill="none" stroke="#57606a" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 818.36 120.46 C 815.99 137.99, 819.17 153.95, 817.53 171.39" fill="none" stroke="#57606a" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 817.32 120.32 C 816.29 136.56, 820.64 154.81, 818.97 170.92" fill="none" stroke="#57606a" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 818 172 L 822.49 161.96" fill="none" stroke="#57606a" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 818 172 L 813.51 161.96" fill="none" stroke="#57606a" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 818.79 119.37 C 791.45 185.35, 762.72 251.27, 734.33 319.34" fill="none" stroke="#4a5560" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 5"/>
+  <path d="M 734 320 L 742.02 312.48" fill="none" stroke="#4a5560" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 734 320 L 733.75 309" fill="none" stroke="#4a5560" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="744.4" y="202" width="63.199999999999996" height="15" rx="3" fill="#f6f8fa"/>
+  <text x="776" y="214" text-anchor="middle" font-family='MDPHand, Segoe Print, Bradley Hand, cursive' font-size="13" fill="#4a5560">metrics</text>
+  <path d="M 91.6 263.41 C 124.57 203.64, 156.09 140.63, 192.13 77.87" fill="none" stroke="#4a5560" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 5"/>
+  <path d="M 192 78 L 183.27 84.69" fill="none" stroke="#4a5560" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 192 78 L 191.15 88.97" fill="none" stroke="#4a5560" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="102.30000000000001" y="153" width="78.39999999999999" height="15" rx="3" fill="#f6f8fa"/>
+  <text x="141.5" y="165" text-anchor="middle" font-family='MDPHand, Segoe Print, Bradley Hand, cursive' font-size="13" fill="#4a5560">schedules</text>
+  <path d="M 170.68 301.94 C 188.37 302.81, 207.17 303.71, 226.26 306.4" fill="none" stroke="#4a5560" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 5"/>
+  <path d="M 226 307 L 216.49 301.47" fill="none" stroke="#4a5560" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 226 307 L 215.54 310.39" fill="none" stroke="#4a5560" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="170.2" y="286" width="55.599999999999994" height="15" rx="3" fill="#f6f8fa"/>
+  <text x="198" y="298" text-anchor="middle" font-family='MDPHand, Segoe Print, Bradley Hand, cursive' font-size="13" fill="#4a5560">expiry</text>
   <rect x="16" y="20" width="135" height="50" rx="12" fill="#f5f0ff"/>
-  <path d="M 28.47 20.26 C 64.28 20.34, 100.79 19.53, 138.91 20.33" fill="none" stroke="#8250df" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 27.92 19.55 C 64.52 20.31, 101.55 19, 139.38 20.27" fill="none" stroke="#8250df" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 151.21 31.45 C 151.7 40.96, 150.86 48.87, 151.08 58.13" fill="none" stroke="#8250df" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 151.26 32.45 C 150.1 40.88, 150.97 49.49, 150.44 57.98" fill="none" stroke="#8250df" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 138.62 70.22 C 102.65 69.84, 65.55 69.95, 27.55 69.52" fill="none" stroke="#8250df" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 138.96 69.83 C 102.76 70.31, 65.6 70.17, 27.86 70.24" fill="none" stroke="#8250df" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 16.04 57.96 C 16.91 49.68, 15.52 40.87, 15.86 31.55" fill="none" stroke="#8250df" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 16.42 58.46 C 14.21 49.79, 14.4 40.77, 16.22 31.96" fill="none" stroke="#8250df" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 139 20 Q 151 20, 151 32" fill="none" stroke="#8250df" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 151 58 Q 151 70, 139 70" fill="none" stroke="#8250df" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 28 70 Q 16 70, 16 58" fill="none" stroke="#8250df" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 16 32 Q 16 20, 28 20" fill="none" stroke="#8250df" stroke-width="1.6" stroke-linecap="round"/>
-  <text x="83.5" y="49" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="600" fill="#1f2328">SEC EDGAR</text>
+  <path d="M 28.76 20.43 C 64.06 20.56, 100.5 19.24, 138.85 20.53" fill="none" stroke="#8250df" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 27.87 19.26 C 64.45 20.5, 101.73 18.37, 139.61 20.44" fill="none" stroke="#8250df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 151.21 31.45 C 151.7 40.96, 150.86 48.87, 151.08 58.13" fill="none" stroke="#8250df" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 151.26 32.45 C 150.1 40.88, 150.97 49.49, 150.44 57.98" fill="none" stroke="#8250df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 138.38 70.36 C 102.82 69.74, 65.43 69.91, 27.27 69.21" fill="none" stroke="#8250df" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 138.93 69.73 C 103.01 70.51, 65.51 70.27, 27.77 70.39" fill="none" stroke="#8250df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 16.04 57.96 C 16.91 49.68, 15.52 40.87, 15.86 31.55" fill="none" stroke="#8250df" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 16.42 58.46 C 14.21 49.79, 14.4 40.77, 16.22 31.96" fill="none" stroke="#8250df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 139 20 Q 151 20, 151 32" fill="none" stroke="#8250df" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 151 58 Q 151 70, 139 70" fill="none" stroke="#8250df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 28 70 Q 16 70, 16 58" fill="none" stroke="#8250df" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 16 32 Q 16 20, 28 20" fill="none" stroke="#8250df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="83.5" y="48" text-anchor="middle" font-family='MDPHand, Segoe Print, Bradley Hand, cursive' font-size="17" font-weight="600" fill="#1f2328">SEC EDGAR</text>
   <rect x="16" y="86" width="135" height="50" rx="12" fill="#f5f0ff"/>
-  <path d="M 27.72 85.79 C 64.3 87.02, 101.32 87.69, 139.42 86.48" fill="none" stroke="#8250df" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 28.42 86.33 C 64.87 85.53, 101.29 85.47, 139.58 86.51" fill="none" stroke="#8250df" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 150.8 98.07 C 151.74 106.18, 151.55 114.85, 150.57 123.6" fill="none" stroke="#8250df" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 151.56 97.55 C 150.45 106.27, 151.62 115.33, 151.03 124.2" fill="none" stroke="#8250df" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 138.56 135.94 C 102.85 136.52, 65.71 135.53, 27.94 135.76" fill="none" stroke="#8250df" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 139.63 136.24 C 102.33 135.67, 65.59 137.72, 27.43 135.91" fill="none" stroke="#8250df" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 15.81 124.38 C 15.44 115.6, 15.41 106.8, 16.05 97.82" fill="none" stroke="#8250df" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 16.13 123.46 C 17.46 115.58, 14.96 106.6, 16.53 97.87" fill="none" stroke="#8250df" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 139 86 Q 151 86, 151 98" fill="none" stroke="#8250df" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 151 124 Q 151 136, 139 136" fill="none" stroke="#8250df" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 28 136 Q 16 136, 16 124" fill="none" stroke="#8250df" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 16 98 Q 16 86, 28 86" fill="none" stroke="#8250df" stroke-width="1.6" stroke-linecap="round"/>
-  <text x="83.5" y="115" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="600" fill="#1f2328">FRED</text>
+  <path d="M 27.55 85.66 C 64.1 87.65, 101.35 88.75, 139.68 86.78" fill="none" stroke="#8250df" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 28.68 86.54 C 65.02 85.24, 101.3 85.15, 139.94 86.82" fill="none" stroke="#8250df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 150.8 98.07 C 151.74 106.18, 151.55 114.85, 150.57 123.6" fill="none" stroke="#8250df" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 151.56 97.55 C 150.45 106.27, 151.62 115.33, 151.03 124.2" fill="none" stroke="#8250df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 138.29 135.9 C 103.14 136.84, 65.7 135.24, 27.89 135.62" fill="none" stroke="#8250df" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 140.02 136.38 C 102.3 135.47, 65.5 138.79, 27.07 135.85" fill="none" stroke="#8250df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 15.81 124.38 C 15.44 115.6, 15.41 106.8, 16.05 97.82" fill="none" stroke="#8250df" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 16.13 123.46 C 17.46 115.58, 14.96 106.6, 16.53 97.87" fill="none" stroke="#8250df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 139 86 Q 151 86, 151 98" fill="none" stroke="#8250df" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 151 124 Q 151 136, 139 136" fill="none" stroke="#8250df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 28 136 Q 16 136, 16 124" fill="none" stroke="#8250df" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 16 98 Q 16 86, 28 86" fill="none" stroke="#8250df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="83.5" y="114" text-anchor="middle" font-family='MDPHand, Segoe Print, Bradley Hand, cursive' font-size="17" font-weight="600" fill="#1f2328">FRED</text>
   <rect x="196" y="50" width="150" height="56" rx="12" fill="#eef6ff"/>
-  <path d="M 207.44 49.56 C 250 51.43, 291.09 49.66, 333.83 50.64" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 208.19 50.41 C 249.35 48.85, 291.4 49.22, 333.4 49.73" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 345.54 61.48 C 347.61 72.74, 345.34 83.26, 345.71 94.34" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 346.24 61.37 C 345.37 72.42, 346.26 83.14, 345.62 93.56" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 333.95 105.9 C 292.57 105.56, 250.84 106.62, 208.54 106.24" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 334.2 105.45 C 292.7 106.69, 250.54 104.54, 207.71 105.62" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 195.92 93.44 C 195.37 83.32, 196.77 73.31, 196.19 61.79" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 196.25 94.43 C 196.49 83.75, 197.45 72.72, 195.88 62.63" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 334 50 Q 346 50, 346 62" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 346 94 Q 346 106, 334 106" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 208 106 Q 196 106, 196 94" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 196 62 Q 196 50, 208 50" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round"/>
-  <text x="271" y="82" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="600" fill="#1f2328">batch loaders</text>
+  <path d="M 207.08 49.28 C 250.27 52.32, 291.05 49.44, 333.72 51.03" fill="none" stroke="#0969da" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 208.31 50.67 C 249.21 48.14, 291.55 48.73, 333.02 49.57" fill="none" stroke="#0969da" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 345.49 61.43 C 347.79 72.76, 345.26 83.28, 345.68 94.38" fill="none" stroke="#0969da" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 346.27 61.3 C 345.3 72.41, 346.29 83.14, 345.57 93.51" fill="none" stroke="#0969da" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 333.92 105.84 C 292.67 105.28, 250.84 107.01, 208.88 106.39" fill="none" stroke="#0969da" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 334.32 105.1 C 292.88 107.12, 250.35 103.62, 207.52 105.39" fill="none" stroke="#0969da" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 195.91 93.38 C 195.3 83.3, 196.85 73.35, 196.22 61.77" fill="none" stroke="#0969da" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 196.27 94.48 C 196.55 83.79, 197.61 72.7, 195.86 62.71" fill="none" stroke="#0969da" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 334 50 Q 346 50, 346 62" fill="none" stroke="#0969da" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 346 94 Q 346 106, 334 106" fill="none" stroke="#0969da" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 208 106 Q 196 106, 196 94" fill="none" stroke="#0969da" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 196 62 Q 196 50, 208 50" fill="none" stroke="#0969da" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="271" y="81" text-anchor="middle" font-family='MDPHand, Segoe Print, Bradley Hand, cursive' font-size="17" font-weight="600" fill="#1f2328">batch loaders</text>
   <rect x="388" y="50" width="120" height="60" rx="6" fill="#eefbf1"/>
   <ellipse cx="448" cy="52" rx="60" ry="10" fill="#eefbf1"/>
-  <path d="M 388.17 52.16 C 388.75 70.5, 389.25 89.13, 388.45 108.43" fill="none" stroke="#1a7f37" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 387.84 52.14 C 386.62 70.72, 388.48 88.86, 387.42 108.47" fill="none" stroke="#1a7f37" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 508.42 52.12 C 507.92 70.75, 507.99 89.29, 507.88 108.11" fill="none" stroke="#1a7f37" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 508.01 52.13 C 506.99 70.24, 507.07 89.1, 507.72 107.51" fill="none" stroke="#1a7f37" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 388 52 A 60 10 0 0 1 508 52" fill="none" stroke="#1a7f37" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 388 52 A 60 10 0 0 0 508 52" fill="none" stroke="#1a7f37" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 388 108 A 60 10 0 0 0 508 108" fill="none" stroke="#1a7f37" stroke-width="1.6" stroke-linecap="round"/>
-  <text x="448" y="84" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="600" fill="#1f2328">ClickHouse</text>
+  <path d="M 388.27 52.26 C 389.22 70.52, 390.03 89.23, 388.73 108.7" fill="none" stroke="#1a7f37" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 387.74 52.23 C 385.75 70.87, 388.77 88.79, 387.06 108.76" fill="none" stroke="#1a7f37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 508.68 52.2 C 507.86 70.92, 507.99 89.5, 507.8 108.18" fill="none" stroke="#1a7f37" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 508.01 52.21 C 506.36 70.08, 506.49 89.19, 507.54 107.2" fill="none" stroke="#1a7f37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 388 52 A 60 10 0 0 1 508 52" fill="none" stroke="#1a7f37" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 388 52 A 60 10 0 0 0 508 52" fill="none" stroke="#1a7f37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 388 108 A 60 10 0 0 0 508 108" fill="none" stroke="#1a7f37" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="448" y="83" text-anchor="middle" font-family='MDPHand, Segoe Print, Bradley Hand, cursive' font-size="17" font-weight="600" fill="#1f2328">ClickHouse</text>
   <rect x="552" y="32" width="155" height="92" rx="12" fill="#fff0f7"/>
-  <path d="M 564.53 31.45 C 607.36 32.75, 650.28 31.78, 694.91 31.78" fill="none" stroke="#bf3989" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 563.84 32.02 C 606.97 30.9, 650.25 31.25, 695.12 32.3" fill="none" stroke="#bf3989" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 707.42 43.88 C 707.36 66.75, 707.81 89.2, 706.8 112.33" fill="none" stroke="#bf3989" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 706.51 44.47 C 708.19 66.46, 705.87 88.83, 707.12 111.64" fill="none" stroke="#bf3989" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 695.53 124.04 C 651.71 122.45, 608.08 123.85, 563.39 123.63" fill="none" stroke="#bf3989" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 694.53 124.47 C 651.88 124.21, 608.4 124.98, 563.87 124.2" fill="none" stroke="#bf3989" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 551.49 112.46 C 551.82 89.51, 551.74 67, 552.34 43.73" fill="none" stroke="#bf3989" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 552.01 112.23 C 553.11 89.11, 552.97 67.49, 551.43 44.03" fill="none" stroke="#bf3989" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 695 32 Q 707 32, 707 44" fill="none" stroke="#bf3989" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 707 112 Q 707 124, 695 124" fill="none" stroke="#bf3989" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 564 124 Q 552 124, 552 112" fill="none" stroke="#bf3989" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 552 44 Q 552 32, 564 32" fill="none" stroke="#bf3989" stroke-width="1.6" stroke-linecap="round"/>
-  <text x="629.5" y="64" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="600" fill="#1f2328">dbt</text>
-  <text x="629.5" y="82" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="400" fill="#57606a">staging → marts</text>
-  <text x="629.5" y="100" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="400" fill="#57606a">33 tests</text>
+  <path d="M 564.86 31.11 C 607.44 33.22, 650.17 31.65, 694.85 31.64" fill="none" stroke="#bf3989" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 563.74 32.03 C 606.8 30.2, 650.13 30.78, 695.2 32.48" fill="none" stroke="#bf3989" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 707.68 43.81 C 707.59 66.94, 708.32 89.4, 706.68 112.53" fill="none" stroke="#bf3989" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 706.21 44.77 C 708.93 66.47, 705.17 88.8, 707.2 111.41" fill="none" stroke="#bf3989" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 695.86 124.06 C 651.67 121.48, 607.79 123.76, 563.02 123.39" fill="none" stroke="#bf3989" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 694.24 124.76 C 651.95 124.34, 608.31 125.6, 563.79 124.33" fill="none" stroke="#bf3989" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 551.17 112.75 C 551.71 89.48, 551.58 66.93, 552.55 43.56" fill="none" stroke="#bf3989" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 552.01 112.37 C 553.81 88.83, 553.58 67.72, 551.07 44.04" fill="none" stroke="#bf3989" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 695 32 Q 707 32, 707 44" fill="none" stroke="#bf3989" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 707 112 Q 707 124, 695 124" fill="none" stroke="#bf3989" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 564 124 Q 552 124, 552 112" fill="none" stroke="#bf3989" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 552 44 Q 552 32, 564 32" fill="none" stroke="#bf3989" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="629.5" y="61" text-anchor="middle" font-family='MDPHand, Segoe Print, Bradley Hand, cursive' font-size="17" font-weight="600" fill="#1f2328">dbt</text>
+  <text x="629.5" y="81" text-anchor="middle" font-family='MDPHand, Segoe Print, Bradley Hand, cursive' font-size="14.5" font-weight="400" fill="#4a5560">staging → marts</text>
+  <text x="629.5" y="101" text-anchor="middle" font-family='MDPHand, Segoe Print, Bradley Hand, cursive' font-size="14.5" font-weight="400" fill="#4a5560">33 tests</text>
   <rect x="748" y="44" width="140" height="72" rx="12" fill="#eef6ff"/>
-  <path d="M 759.53 44.2 C 798.25 44.2, 836.91 45.14, 876.07 43.73" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 759.83 44.53 C 798.7 44.13, 836.17 43.62, 875.43 44.33" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 888.13 55.52 C 889.71 71.4, 886.88 87.94, 888 104.18" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 888.14 55.53 C 889.05 72.13, 886.43 87.55, 888.43 104.21" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 875.56 116.45 C 837.28 114.87, 799.23 117.49, 760.47 115.73" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 876.6 115.56 C 838.02 114.87, 799.48 116.33, 759.51 115.48" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 748.31 103.69 C 746.83 88.16, 748.99 72.02, 748.18 55.69" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 747.42 104.17 C 749.29 88.15, 747.31 72.78, 747.85 56.15" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 876 44 Q 888 44, 888 56" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 888 104 Q 888 116, 876 116" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 760 116 Q 748 116, 748 104" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 748 56 Q 748 44, 760 44" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round"/>
-  <text x="818" y="75" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="600" fill="#1f2328">FastAPI</text>
-  <text x="818" y="93" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="400" fill="#57606a">REST + WS</text>
+  <path d="M 759.24 44.32 C 798.24 44.33, 837.14 45.86, 876.12 43.56" fill="none" stroke="#0969da" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 759.73 44.86 C 798.97 44.22, 835.92 43.39, 875.07 44.54" fill="none" stroke="#0969da" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 888.21 55.21 C 890.78 71.12, 886.19 88.1, 888.01 104.29" fill="none" stroke="#0969da" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 888.22 55.24 C 889.7 72.31, 885.45 87.47, 888.7 104.34" fill="none" stroke="#0969da" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 875.29 116.73 C 837 114.17, 799.1 118.42, 760.77 115.55" fill="none" stroke="#0969da" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 876.98 115.28 C 838.2 114.16, 799.5 116.54, 759.2 115.16" fill="none" stroke="#0969da" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 748.51 103.49 C 746.09 88.16, 749.61 71.83, 748.29 55.5" fill="none" stroke="#0969da" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 747.05 104.28 C 750.1 88.15, 746.88 73.07, 747.76 56.25" fill="none" stroke="#0969da" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 876 44 Q 888 44, 888 56" fill="none" stroke="#0969da" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 888 104 Q 888 116, 876 116" fill="none" stroke="#0969da" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 760 116 Q 748 116, 748 104" fill="none" stroke="#0969da" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 748 56 Q 748 44, 760 44" fill="none" stroke="#0969da" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="818" y="73" text-anchor="middle" font-family='MDPHand, Segoe Print, Bradley Hand, cursive' font-size="17" font-weight="600" fill="#1f2328">FastAPI</text>
+  <text x="818" y="93" text-anchor="middle" font-family='MDPHand, Segoe Print, Bradley Hand, cursive' font-size="14.5" font-weight="400" fill="#4a5560">REST + WS</text>
   <rect x="748" y="176" width="140" height="54" rx="12" fill="#f6f8fa"/>
-  <path d="M 759.5 175.99 C 797.82 176.91, 836.4 177.7, 876.49 175.37" fill="none" stroke="#57606a" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 760.51 176.56 C 798.37 175.23, 836.14 174.54, 876.5 176.37" fill="none" stroke="#57606a" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 888.09 187.96 C 887.83 197.56, 886.72 207.33, 888.44 217.78" fill="none" stroke="#57606a" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 888.15 188.43 C 888.58 197.7, 887.47 207.98, 887.97 218.58" fill="none" stroke="#57606a" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 876.32 230.43 C 838.04 230.32, 799.58 230.92, 760.54 230.51" fill="none" stroke="#57606a" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 875.95 229.43 C 837.8 231.62, 799.91 228.2, 760.21 229.81" fill="none" stroke="#57606a" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 748.51 218.04 C 748.26 208.12, 747.02 198.02, 748.08 188.53" fill="none" stroke="#57606a" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 747.54 217.47 C 747.51 208.37, 747.22 198.02, 748.52 187.92" fill="none" stroke="#57606a" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 876 176 Q 888 176, 888 188" fill="none" stroke="#57606a" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 888 218 Q 888 230, 876 230" fill="none" stroke="#57606a" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 760 230 Q 748 230, 748 218" fill="none" stroke="#57606a" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 748 188 Q 748 176, 760 176" fill="none" stroke="#57606a" stroke-width="1.6" stroke-linecap="round"/>
-  <text x="818" y="207" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="600" fill="#1f2328">Live dashboard</text>
+  <path d="M 759.19 175.98 C 797.54 177.48, 836.3 178.77, 876.8 174.97" fill="none" stroke="#57606a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 760.83 176.91 C 798.43 174.75, 835.88 173.62, 876.82 176.6" fill="none" stroke="#57606a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 888.1 187.95 C 887.82 197.55, 886.66 207.31, 888.46 217.77" fill="none" stroke="#57606a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 888.16 188.45 C 888.6 197.69, 887.44 207.99, 887.97 218.6" fill="none" stroke="#57606a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 876.52 230.7 C 838.24 230.51, 799.67 231.5, 760.88 230.84" fill="none" stroke="#57606a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 875.91 229.07 C 837.85 232.63, 800.2 227.08, 760.33 229.69" fill="none" stroke="#57606a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 748.53 218.05 C 748.27 208.13, 746.98 198.01, 748.08 188.56" fill="none" stroke="#57606a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 747.52 217.44 C 747.49 208.38, 747.19 198.01, 748.54 187.92" fill="none" stroke="#57606a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 876 176 Q 888 176, 888 188" fill="none" stroke="#57606a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 888 218 Q 888 230, 876 230" fill="none" stroke="#57606a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 760 230 Q 748 230, 748 218" fill="none" stroke="#57606a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 748 188 Q 748 176, 760 176" fill="none" stroke="#57606a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="818" y="206" text-anchor="middle" font-family='MDPHand, Segoe Print, Bradley Hand, cursive' font-size="17" font-weight="600" fill="#1f2328">Live dashboard</text>
   <rect x="530" y="280" width="200" height="80" rx="12" fill="#f6f8fa"/>
-  <path d="M 542.08 280.23 C 599.62 278.49, 657.8 280.39, 717.97 280.24" fill="none" stroke="#57606a" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 542.19 280.61 C 600.07 280.09, 658.3 279.59, 718.39 280.55" fill="none" stroke="#57606a" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 730.44 291.81 C 731.19 310.12, 729.95 329.29, 729.74 347.88" fill="none" stroke="#57606a" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 729.73 291.38 C 730.94 310.65, 730.23 328.91, 730.01 347.76" fill="none" stroke="#57606a" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 717.41 359.75 C 660.1 361.04, 601.74 360.21, 542.3 360.14" fill="none" stroke="#57606a" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 718.44 359.75 C 660.15 360.93, 602.22 361.4, 542.5 359.47" fill="none" stroke="#57606a" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 529.97 347.8 C 529.64 329.17, 528.77 310.86, 530.39 291.67" fill="none" stroke="#57606a" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 530 348.58 C 531.19 329.67, 530.23 311.11, 529.69 291.67" fill="none" stroke="#57606a" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 718 280 Q 730 280, 730 292" fill="none" stroke="#57606a" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 730 348 Q 730 360, 718 360" fill="none" stroke="#57606a" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 542 360 Q 530 360, 530 348" fill="none" stroke="#57606a" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 530 292 Q 530 280, 542 280" fill="none" stroke="#57606a" stroke-width="1.6" stroke-linecap="round"/>
-  <text x="630" y="306" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="600" fill="#1f2328">Prometheus · Grafana</text>
-  <text x="630" y="324" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="400" fill="#57606a">Jaeger / OTel</text>
-  <text x="630" y="342" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="400" fill="#57606a">5 SLO rules</text>
+  <path d="M 542.12 280.37 C 599.33 277.55, 657.58 280.63, 717.96 280.39" fill="none" stroke="#57606a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 542.31 280.99 C 600.06 280.14, 658.38 279.33, 718.64 280.89" fill="none" stroke="#57606a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 730.72 291.69 C 731.94 309.9, 729.91 329.49, 729.59 347.8" fill="none" stroke="#57606a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 729.56 290.99 C 731.53 310.75, 730.38 328.88, 730.02 347.61" fill="none" stroke="#57606a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 717.04 359.6 C 660.21 361.69, 601.68 360.34, 542.49 360.22" fill="none" stroke="#57606a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 718.72 359.6 C 660.29 361.52, 602.45 362.28, 542.82 359.14" fill="none" stroke="#57606a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 529.95 347.67 C 529.42 328.95, 528 310.75, 530.63 291.46" fill="none" stroke="#57606a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 530 348.94 C 531.93 329.76, 530.38 311.15, 529.5 291.46" fill="none" stroke="#57606a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 718 280 Q 730 280, 730 292" fill="none" stroke="#57606a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 730 348 Q 730 360, 718 360" fill="none" stroke="#57606a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 542 360 Q 530 360, 530 348" fill="none" stroke="#57606a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 530 292 Q 530 280, 542 280" fill="none" stroke="#57606a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="630" y="303" text-anchor="middle" font-family='MDPHand, Segoe Print, Bradley Hand, cursive' font-size="17" font-weight="600" fill="#1f2328">Prometheus · Grafana</text>
+  <text x="630" y="323" text-anchor="middle" font-family='MDPHand, Segoe Print, Bradley Hand, cursive' font-size="14.5" font-weight="400" fill="#4a5560">Jaeger / OTel</text>
+  <text x="630" y="343" text-anchor="middle" font-family='MDPHand, Segoe Print, Bradley Hand, cursive' font-size="14.5" font-weight="400" fill="#4a5560">5 SLO rules</text>
   <rect x="16" y="268" width="150" height="66" rx="12" fill="#fff4ed"/>
-  <path d="M 27.95 268.08 C 69.16 266.4, 111.16 268.25, 154.34 267.69" fill="none" stroke="#bc4c00" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 27.46 267.86 C 69.27 267.05, 110.98 267.17, 154.14 268.31" fill="none" stroke="#bc4c00" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 166.23 279.39 C 165.14 294.06, 165.69 307.37, 166.13 322.08" fill="none" stroke="#bc4c00" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 165.66 280.48 C 164.92 293.78, 164.56 307.89, 165.37 322.01" fill="none" stroke="#bc4c00" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 153.58 333.79 C 111.96 334.14, 70.61 334.63, 28.57 333.68" fill="none" stroke="#bc4c00" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 154.62 334.22 C 112.5 334.38, 71.04 333.5, 27.73 334.58" fill="none" stroke="#bc4c00" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 15.5 322.31 C 16.56 308.53, 15.12 293.92, 16.13 280.05" fill="none" stroke="#bc4c00" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 16.35 321.5 C 14.48 308.45, 15.89 293.96, 16.48 279.4" fill="none" stroke="#bc4c00" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 154 268 Q 166 268, 166 280" fill="none" stroke="#bc4c00" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 166 322 Q 166 334, 154 334" fill="none" stroke="#bc4c00" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 28 334 Q 16 334, 16 322" fill="none" stroke="#bc4c00" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 16 280 Q 16 268, 28 268" fill="none" stroke="#bc4c00" stroke-width="1.6" stroke-linecap="round"/>
-  <text x="91" y="296" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="600" fill="#1f2328">Airflow 3</text>
-  <text x="91" y="314" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="400" fill="#57606a">batch only</text>
+  <path d="M 27.92 268.12 C 68.89 265.39, 111.15 268.41, 154.56 267.49" fill="none" stroke="#bc4c00" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 27.12 267.78 C 69.08 266.46, 110.87 266.65, 154.23 268.5" fill="none" stroke="#bc4c00" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 166.33 279.11 C 164.74 294.15, 165.55 307.22, 166.19 322.12" fill="none" stroke="#bc4c00" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 165.51 280.7 C 164.42 293.74, 163.89 307.97, 165.08 322.01" fill="none" stroke="#bc4c00" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 153.32 333.65 C 111.68 334.23, 70.47 335.03, 28.92 333.49" fill="none" stroke="#bc4c00" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 155 334.35 C 112.55 334.62, 71.17 333.19, 27.55 334.94" fill="none" stroke="#bc4c00" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 15.27 322.45 C 16.82 308.71, 14.72 293.76, 16.19 280.08" fill="none" stroke="#bc4c00" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 16.52 321.27 C 13.78 308.6, 15.84 293.82, 16.7 279.12" fill="none" stroke="#bc4c00" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 154 268 Q 166 268, 166 280" fill="none" stroke="#bc4c00" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 166 322 Q 166 334, 154 334" fill="none" stroke="#bc4c00" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 28 334 Q 16 334, 16 322" fill="none" stroke="#bc4c00" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 16 280 Q 16 268, 28 268" fill="none" stroke="#bc4c00" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="91" y="294" text-anchor="middle" font-family='MDPHand, Segoe Print, Bradley Hand, cursive' font-size="17" font-weight="600" fill="#1f2328">Airflow 3</text>
+  <text x="91" y="314" text-anchor="middle" font-family='MDPHand, Segoe Print, Bradley Hand, cursive' font-size="14.5" font-weight="400" fill="#4a5560">batch only</text>
   <rect x="230" y="280" width="130" height="54" rx="6" fill="#eefbf1"/>
   <ellipse cx="295" cy="282" rx="65" ry="10" fill="#eefbf1"/>
-  <path d="M 230.29 282.36 C 230.27 298.39, 231.15 315.47, 229.53 332.22" fill="none" stroke="#1a7f37" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 230.6 281.36 C 229.73 298.81, 231.13 314.85, 229.52 331.89" fill="none" stroke="#1a7f37" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 360.22 281.78 C 358.12 298.96, 360.48 315.44, 359.82 332.21" fill="none" stroke="#1a7f37" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 360.46 281.51 C 361.17 298.92, 358.76 315.42, 360.46 331.38" fill="none" stroke="#1a7f37" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 230 282 A 65 10 0 0 1 360 282" fill="none" stroke="#1a7f37" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 230 282 A 65 10 0 0 0 360 282" fill="none" stroke="#1a7f37" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 230 332 A 65 10 0 0 0 360 332" fill="none" stroke="#1a7f37" stroke-width="1.6" stroke-linecap="round"/>
-  <text x="295" y="311" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="600" fill="#1f2328">Iceberg</text>
+  <path d="M 230.47 282.58 C 230.43 298.32, 231.87 315.76, 229.23 332.35" fill="none" stroke="#1a7f37" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 230.97 280.97 C 229.57 299.01, 231.84 314.75, 229.22 331.82" fill="none" stroke="#1a7f37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 360.35 281.65 C 356.95 299.24, 360.77 315.71, 359.7 332.34" fill="none" stroke="#1a7f37" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 360.75 281.21 C 361.9 299.18, 357.98 315.69, 360.74 330.99" fill="none" stroke="#1a7f37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 230 282 A 65 10 0 0 1 360 282" fill="none" stroke="#1a7f37" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 230 282 A 65 10 0 0 0 360 282" fill="none" stroke="#1a7f37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 230 332 A 65 10 0 0 0 360 332" fill="none" stroke="#1a7f37" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="295" y="310" text-anchor="middle" font-family='MDPHand, Segoe Print, Bradley Hand, cursive' font-size="17" font-weight="600" fill="#1f2328">Iceberg</text>
 </svg>
