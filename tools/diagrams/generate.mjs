@@ -71,15 +71,15 @@ const FONT =
 function textBlock(node, theme) {
   const cx = node.x + node.w / 2;
   const lines = node.label;
-  const lineH = 15;
+  const lineH = 18;
   // Vertically centre the stack; the title line is a little taller.
   const total = lines.length * lineH;
-  const top = node.y + node.h / 2 - total / 2 + 11;
+  const top = node.y + node.h / 2 - total / 2 + 13;
   return lines
     .map((l, i) => {
       const bold = i === 0;
       const fill = bold ? theme.text : theme.muted;
-      const size = bold ? 12.5 : 11;
+      const size = bold ? 14.5 : 12.5;
       const weight = bold ? 600 : 400;
       return `  <text x="${cx}" y="${top + i * lineH}" text-anchor="middle" font-family='${FONT}' font-size="${size}" font-weight="${weight}" fill="${fill}">${esc(l)}</text>`;
     })
@@ -124,8 +124,8 @@ function drawEdge(edge, nodes, theme, rand) {
   const head = arrowHead(x1, y1, x2, y2, rand);
 
   const label = edge.label
-    ? `  <rect x="${(x1 + x2) / 2 - edge.label.length * 3.2 - 4}" y="${(y1 + y2) / 2 - 17}" width="${edge.label.length * 6.4 + 8}" height="14" rx="3" fill="${theme.fills.obs}"/>\n` +
-      `  <text x="${(x1 + x2) / 2}" y="${(y1 + y2) / 2 - 6}" text-anchor="middle" font-family='${FONT}' font-size="10" fill="${theme.muted}">${esc(edge.label)}</text>`
+    ? `  <rect x="${(x1 + x2) / 2 - edge.label.length * 3.5 - 4}" y="${(y1 + y2) / 2 - 18}" width="${edge.label.length * 7 + 8}" height="15" rx="3" fill="${theme.fills.obs}"/>\n` +
+      `  <text x="${(x1 + x2) / 2}" y="${(y1 + y2) / 2 - 6}" text-anchor="middle" font-family='${FONT}' font-size="11.5" fill="${theme.muted}">${esc(edge.label)}</text>`
     : "";
 
   return (
@@ -180,37 +180,33 @@ ${body}
 
 const streaming = {
   seed: 20261106,
-  w: 1180,
-  h: 330,
+  w: 900,
+  h: 300,
   alt: "Streaming path: Coinbase and news feeds into ingest services, into Kafka, through Flink SQL event-time windows, out to ClickHouse and Iceberg.",
   nodes: {
-    cb: { x: 20, y: 40, w: 160, h: 58, kind: "src", label: ["Coinbase WS", "public · keyless · 24/7"] },
-    rss: { x: 20, y: 150, w: 160, h: 58, kind: "src", label: ["Crypto news RSS", "3 feeds"] },
+    cb: { x: 16, y: 26, w: 165, h: 60, kind: "src", label: ["Coinbase WS", "public · keyless · 24/7"] },
+    rss: { x: 16, y: 136, w: 165, h: 60, kind: "src", label: ["Crypto news RSS", "3 feeds"] },
 
-    ic: { x: 235, y: 40, w: 160, h: 58, kind: "svc", label: ["ingest-crypto", "validate · normalise"] },
-    inn: { x: 235, y: 150, w: 160, h: 58, kind: "svc", label: ["ingest-news", "tag · score sentiment"] },
+    ic: { x: 220, y: 26, w: 160, h: 60, kind: "svc", label: ["ingest-crypto", "validate · normalise"] },
+    inn: { x: 220, y: 136, w: 160, h: 60, kind: "svc", label: ["ingest-news", "tag · score sentiment"] },
 
-    raw: { x: 450, y: 88, w: 150, h: 64, kind: "bus", shape: "bus", label: ["Kafka 4.3 · KRaft", "ticks.raw", "news.raw"] },
-    dlq: { x: 450, y: 236, w: 150, h: 50, kind: "bus", shape: "bus", label: ["ticks.dlq", "unparseable"] },
+    raw: { x: 418, y: 68, w: 140, h: 78, kind: "bus", shape: "bus", label: ["Kafka 4.3", "ticks.raw", "news.raw"] },
+    dlq: { x: 418, y: 216, w: 140, h: 54, kind: "bus", shape: "bus", label: ["ticks.dlq"] },
 
-    fl: { x: 655, y: 80, w: 170, h: 80, kind: "eng", label: ["Flink 2.1 · SQL", "event-time windows", "watermarks"] },
+    fl: { x: 594, y: 56, w: 160, h: 100, kind: "eng", label: ["Flink 2.1 SQL", "event-time windows", "watermarks", "bars · signals · late"] },
 
-    der: { x: 880, y: 170, w: 160, h: 74, kind: "bus", shape: "bus", label: ["Kafka · derived", "bars · signals", "sentiment · late"] },
-    ice: { x: 880, y: 40, w: 150, h: 70, kind: "store", shape: "cylinder", label: ["Iceberg on S3", "history · Parquet"] },
-
-    ch: { x: 1055, y: 100, w: 110, h: 80, kind: "store", shape: "cylinder", label: ["ClickHouse", "hot"] },
+    ch: { x: 790, y: 24, w: 100, h: 80, kind: "store", shape: "cylinder", label: ["ClickHouse", "hot"] },
+    ice: { x: 790, y: 140, w: 100, h: 80, kind: "store", shape: "cylinder", label: ["Iceberg", "history"] },
   },
   edges: [
     { from: "cb", to: "ic" },
     { from: "rss", to: "inn" },
     { from: "ic", to: "raw" },
     { from: "inn", to: "raw" },
-    { from: "ic", to: "dlq", fromSide: "bottom", toSide: "left", dashed: true },
+    { from: "ic", to: "dlq", fromSide: "bottom", toSide: "top", dashed: true },
     { from: "raw", to: "fl" },
+    { from: "fl", to: "ch" },
     { from: "fl", to: "ice" },
-    { from: "fl", to: "der", fromSide: "bottom", toSide: "left" },
-    { from: "der", to: "ch" },
-    { from: "ice", to: "ch" },
   ],
 };
 
@@ -218,25 +214,26 @@ const streaming = {
 
 const serving = {
   seed: 20261107,
-  w: 1180,
-  h: 320,
+  w: 900,
+  h: 380,
   alt: "Serving and orchestration: batch loaders and ClickHouse into dbt marts, into FastAPI and the dashboard, with Airflow scheduling batch work and Prometheus, Grafana and Jaeger observing.",
   nodes: {
-    sec: { x: 20, y: 30, w: 125, h: 44, kind: "src", label: ["SEC EDGAR"] },
-    fred: { x: 20, y: 96, w: 125, h: 44, kind: "src", label: ["FRED"] },
-    af: { x: 20, y: 200, w: 125, h: 58, kind: "eng", label: ["Airflow 3", "batch only"] },
+    sec: { x: 16, y: 20, w: 135, h: 50, kind: "src", label: ["SEC EDGAR"] },
+    fred: { x: 16, y: 86, w: 135, h: 50, kind: "src", label: ["FRED"] },
 
-    batch: { x: 210, y: 58, w: 150, h: 54, kind: "svc", label: ["batch loaders"] },
-    ice: { x: 210, y: 200, w: 140, h: 62, kind: "store", shape: "cylinder", label: ["Iceberg"] },
+    batch: { x: 196, y: 50, w: 150, h: 56, kind: "svc", label: ["batch loaders"] },
 
-    ch: { x: 420, y: 52, w: 130, h: 70, kind: "store", shape: "cylinder", label: ["ClickHouse"] },
+    ch: { x: 388, y: 42, w: 120, h: 76, kind: "store", shape: "cylinder", label: ["ClickHouse"] },
 
-    dbt: { x: 615, y: 46, w: 165, h: 78, kind: "bus", label: ["dbt", "staging → marts", "33 tests"] },
+    dbt: { x: 552, y: 32, w: 155, h: 92, kind: "bus", label: ["dbt", "staging → marts", "33 tests"] },
 
-    api: { x: 840, y: 52, w: 155, h: 66, kind: "svc", label: ["FastAPI", "REST + WebSocket"] },
+    api: { x: 748, y: 44, w: 140, h: 72, kind: "svc", label: ["FastAPI", "REST + WS"] },
 
-    ui: { x: 1035, y: 20, w: 130, h: 50, kind: "obs", label: ["Live dashboard"] },
-    obs: { x: 1000, y: 180, w: 165, h: 74, kind: "obs", label: ["Prometheus · Grafana", "Jaeger / OTel", "5 SLO rules"] },
+    ui: { x: 748, y: 176, w: 140, h: 54, kind: "obs", label: ["Live dashboard"] },
+    obs: { x: 530, y: 280, w: 200, h: 80, kind: "obs", label: ["Prometheus · Grafana", "Jaeger / OTel", "5 SLO rules"] },
+
+    af: { x: 16, y: 268, w: 150, h: 66, kind: "eng", label: ["Airflow 3", "batch only"] },
+    ice: { x: 230, y: 272, w: 130, h: 70, kind: "store", shape: "cylinder", label: ["Iceberg"] },
   },
   edges: [
     { from: "sec", to: "batch" },
@@ -244,11 +241,10 @@ const serving = {
     { from: "batch", to: "ch" },
     { from: "ch", to: "dbt" },
     { from: "dbt", to: "api" },
-    { from: "api", to: "ui" },
-    { from: "api", to: "obs", fromSide: "bottom", toSide: "left", dashed: true, label: "metrics" },
+    { from: "api", to: "ui", fromSide: "bottom", toSide: "top" },
+    { from: "api", to: "obs", fromSide: "bottom", toSide: "right", dashed: true, label: "metrics" },
     { from: "af", to: "batch", fromSide: "top", toSide: "left", dashed: true, label: "schedules" },
-    { from: "af", to: "ice", dashed: true, label: "expiry" },
-    { from: "af", to: "dbt", fromSide: "bottom", toSide: "bottom", dashed: true, label: "schedules" },
+    { from: "af", to: "ice", dashed: true, label: "snapshot expiry" },
   ],
 };
 
